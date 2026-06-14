@@ -1,18 +1,19 @@
 # SCT_WD_3
-# Calculator Web Application
+ # Quiz Game Application
 
 ## Description
 
-A fully functional Calculator Web Application built using HTML, CSS, and JavaScript. This project performs basic arithmetic operations and provides an interactive user interface for users to perform calculations efficiently. It helps in understanding DOM manipulation, event handling, input parsing, and error handling in JavaScript.
+The Quiz Game Application is an interactive web-based quiz platform developed using HTML, CSS, and JavaScript. It presents users with different types of questions, collects responses, evaluates answers, and displays the final score. The application provides an engaging way to test knowledge while improving front-end development skills.
 
 ## Features
 
-* Basic arithmetic operations (+, −, ×, ÷)
-* Clear and delete functionality
-* Keyboard input support
-* Real-time display updates
-* Error handling for invalid expressions
-* Responsive and user-friendly design
+* Multiple-choice questions
+* Single-select and multi-select question types
+* Fill-in-the-blank questions
+* Real-time answer validation
+* Score calculation and result display
+* Responsive and user-friendly interface
+* Interactive gameplay experience
 
 ## Technologies Used
 
@@ -22,21 +23,20 @@ A fully functional Calculator Web Application built using HTML, CSS, and JavaScr
 
 ## How to Run
 
-1. Download or clone the repository.
-2. Open the `index.html` file in any web browser.
-3. Start performing calculations using buttons or keyboard input.
+1. Download or clone the project repository.
+2. Open the `index.html` file in a web browser.
+3. Start the quiz and view your score at the end.
 
 ## Learning Outcomes
 
 * DOM Manipulation
 * Event Handling
-* Input Parsing
-* Arithmetic Operations
-* Keyboard Event Handling
-* Error Handling in JavaScript
+* Form Validation
+* JavaScript Logic Building
+* Dynamic Content Rendering
+* User Interface Design
 
 ## Author
 
 **Swaroopa Kinnera**
 Computer Science and Engineering Student
-Interested in Web Development, Artificial Intelligence, and Machine Learning.
